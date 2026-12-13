@@ -1,6 +1,16 @@
 
 # 💫 About Me:
-🔭 I’m currently working on signal processing applications and full-stack Android development.<br>👯 I’m looking to collaborate on projects involving Python, Java, or interesting hardware-software integrations.<br>🤝 I’m looking for help with mastering complex system architectures and improving my algorithm efficiency.<br>🌱 I’m currently learning the signal analysis alongside modern Object-Oriented Programming practices.<br>💬 Ask me about building real-time trackers, Data Structures and Algorithms, or the math behind musical frequencies.<br>⚡ Fun fact I spend a lot of my time bridging the gap between classical music theory and digital audio analysis.
+
+
+👯 I’m looking to collaborate on projects involving **Python, Machine Learning, Signal Processing, and Computer vision**.
+
+🤝 I’m interested in understanding complex research problems, mathematical modelling, and developing efficient algorithms.
+
+🌱 I’m currently exploring **Deep Learning for Speech, Wavelet Scattering Transforms, and Statistical Learning**, alongside strengthening my foundations in mathematics and computer science.
+
+💬 Ask me about **Signal Processing, Machine Learning, Data Structures & Algorithms, Speech Technology, or the mathematics behind musical frequencies**.
+
+⚡ Fun fact: I enjoy bridging the gap between **Carnatic music theory and computational audio analysis**.
 
 
 ## 🌐 Socials:
