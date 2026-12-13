@@ -1,6 +1,6 @@
 
 # 💫 About Me:
-
+🔭 I’m currently working on Speech Processing, Applied Machine Learning, and Signal Analysis, with a focus on exploring ML applications in audio and healthcare.
 
 👯 I’m looking to collaborate on projects involving **Python, Machine Learning, Signal Processing, and Computer vision**.
 
